@@ -1,0 +1,29 @@
+# Build output directories
+build/
+build-wasm/
+debug/
+release/
+
+# Qt generated
+Makefile
+Makefile.Debug
+Makefile.Release
+*.pro.user
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+
+# Object files
+*.obj
+*.o
+
+# Log files
+*.log
+build_log.txt
+
+# IDE
+.vs/
+.vscode/
+
+# Do NOT ignore docs/ (GitHub Pages deployment)
+!docs/

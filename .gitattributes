@@ -1,0 +1,10 @@
+# Mark binary files
+*.wasm binary
+*.ttf binary
+*.svg binary
+*.exe binary
+*.dll binary
+*.lib binary
+*.a binary
+*.obj binary
+*.o binary
